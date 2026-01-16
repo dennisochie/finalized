@@ -936,6 +936,62 @@ footer {
     margin-top: 70px;
     font-size: 18px;
 }
+/* ================= Hero Overlay - Small Screens ================= */
+@media screen and (max-width: 768px) {
+
+    .hero-overlay {
+        position: absolute !important;
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -50%) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+        text-align: center !important;
+        padding: 1rem !important;
+        max-width: 90% !important;
+        background: rgba(0, 0, 0, 0.45) !important;
+        border-radius: 10px !important;
+        box-sizing: border-box !important;
+    }
+
+    .hero-overlay h1 {
+        font-size: clamp(20px, 6vw, 32px) !important;
+        margin: 0 0 0.5rem 0 !important; /* remove large top margin */
+        line-height: 1.2 !important;
+        color: white !important;
+    }
+
+    .hero-overlay p {
+        font-size: clamp(12px, 3vw, 16px) !important;
+        margin: 0 0 1rem 0 !important; /* remove large top margin */
+        color: white !important;
+        max-width: 100% !important;
+    }
+
+    .hero-overlay .cta-buttons {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0.6rem !important;
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    .hero-overlay .cta-buttons a {
+        width: 100% !important;
+        text-align: center !important;
+        font-size: 0.95rem !important;
+        padding: 0.6rem 0 !important;
+    }
+
+    /* Navigation Arrows */
+    .arrow {
+        font-size: 1.2rem !important;
+        padding: 0.3rem 0.6rem !important;
+    }
+}
+
 
 /* Navigation Arrows */
 .arrow {
@@ -1982,6 +2038,7 @@ header {
         font-size: 1rem !important;
     }
 }
+
 
 
 
