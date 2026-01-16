@@ -929,10 +929,11 @@ footer {
 .hero-overlay h1 {
     font-size: 45px;
     font-weight: bold;
+    margin-top: 70px;
 }
 
 .hero-overlay p {
-    margin-top: 10px;
+    margin-top: 70px;
     font-size: 18px;
 }
 
@@ -1981,6 +1982,7 @@ header {
         font-size: 1rem !important;
     }
 }
+
 
 
 
